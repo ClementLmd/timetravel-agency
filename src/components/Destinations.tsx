@@ -26,7 +26,7 @@ const destinations = [
 
 export default function Destinations() {
   return (
-    <section id="destinations" className="py-20 px-6 bg-[#0f0f0f]">
+    <section id="destinations" className="pt-20 pb-32 px-6 bg-[#0f0f0f]">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-bold text-center text-[var(--foreground)] mb-12">
           Nos destinations

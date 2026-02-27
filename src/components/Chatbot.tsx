@@ -54,7 +54,7 @@ export default function Chatbot() {
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[var(--accent)] text-[#0f0f0f] flex items-center justify-center shadow-lg hover:opacity-90 transition-opacity"
+        className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[var(--accent)] text-[#0f0f0f] flex items-center justify-center shadow-lg hover:opacity-90 transition-opacity cursor-pointer"
         aria-label={open ? "Fermer le chat" : "Ouvrir le chat"}
       >
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -70,7 +70,7 @@ export default function Chatbot() {
             <button
               type="button"
               onClick={() => setOpen(false)}
-              className="text-gray-400 hover:text-white transition-colors"
+              className="text-gray-400 hover:text-white transition-colors cursor-pointer"
               aria-label="Fermer"
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
@@ -118,7 +118,7 @@ export default function Chatbot() {
               type="button"
               onClick={sendMessage}
               disabled={loading || !input.trim()}
-              className="rounded-lg bg-[var(--accent)] text-[#0f0f0f] px-4 py-2 text-sm font-medium disabled:opacity-50 hover:opacity-90 transition-opacity"
+              className="rounded-lg bg-[var(--accent)] text-[#0f0f0f] px-4 py-2 text-sm font-medium disabled:opacity-50 hover:opacity-90 transition-opacity cursor-pointer disabled:cursor-not-allowed"
             >
               Envoyer
             </button>
