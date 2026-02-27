@@ -16,10 +16,21 @@ export default function Hero() {
       <button
         type="button"
         onClick={scrollToDestinations}
-        className="px-8 py-3 rounded-lg bg-[var(--accent)] text-[#0f0f0f] font-semibold hover:opacity-90 transition-opacity"
+        className="px-8 py-3 rounded-lg bg-[var(--accent)] text-[#0f0f0f] font-semibold hover:opacity-90 transition-opacity cursor-pointer"
       >
         Explorer les destinations
       </button>
+      <div className="mt-12 w-full max-w-3xl">
+        <video
+          src="/images/Trailer.mp4"
+          controls
+          playsInline
+          className="w-full rounded-lg border border-gray-800 shadow-xl"
+          aria-label="Bande-annonce TimeTravel Agency"
+        >
+          Votre navigateur ne prend pas en charge la lecture vidéo.
+        </video>
+      </div>
     </section>
   );
 }
